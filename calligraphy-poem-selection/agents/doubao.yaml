@@ -1,0 +1,7 @@
+interface:
+  display_name: "书法选文筛查"
+  short_description: "上传征稿启事与电子书 PDF，筛查投稿诗文并出繁简对照"
+  default_prompt: "使用 calligraphy-poem-selection 帮我筛查投稿诗文"
+
+policy:
+  allow_implicit_invocation: true
